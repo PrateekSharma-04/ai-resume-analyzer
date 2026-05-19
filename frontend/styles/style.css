@@ -1,0 +1,96 @@
+/* Background */
+body {
+    background-color: #0f172a;
+}
+
+/* Main container */
+.main {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #ffffff;
+}
+
+/* Center content width */
+.block-container {
+    max-width: 900px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-bottom: 5px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+
+/* File uploader */
+section[data-testid="stFileUploader"] {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    margin-bottom: 10px;
+}
+
+/* Button */
+.stButton > button {
+    width: 100%;
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    color: white;
+    border-radius: 10px;
+    height: 50px;
+    font-size: 16px;
+    border: none;
+    transition: 0.3s ease;
+}
+
+/* Button hover effect */
+.stButton > button:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 4px 15px rgba(56, 189, 248, 0.4);
+}
+
+/* Progress bar */
+.stProgress > div > div > div {
+    background: linear-gradient(90deg, #22c55e, #4ade80);
+}
+
+/* Section spacing */
+div[data-testid="stVerticalBlock"] > div {
+    margin-bottom: 15px;
+}
+
+/* Checkbox spacing */
+.stCheckbox {
+    margin-top: 10px;
+}
+
+/* Metric cards styling */
+[data-testid="stMetric"] {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+/* Section spacing */
+h2, h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Info box styling */
+.stAlert {
+    border-radius: 10px;
+}
